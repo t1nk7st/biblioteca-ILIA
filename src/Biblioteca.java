@@ -87,16 +87,16 @@ public class Biblioteca {
         System.out.println("==============================");
         System.out.println("INFORME " + nombre + " - dia " + hoy);
         System.out.println("==============================");
-        int disp = 0;
+        int disponibles = 0;
         int prest = 0;
         for (Libro l : libros) {
             if (l.isPrestado()) {
                 prest++;
             } else {
-                disp++;
+                disponibles++;
             }
         }
-        System.out.println("Libros: " + libros.size() + " (disponibles: " + disp + ", prestados: " + prest + ")");
+        System.out.println("Libros: " + libros.size() + " (disponibles: " + disponibles + ", prestados: " + prest + ")");
         System.out.println("--- Prestamos activos ---");
         double total = 0;
         for (Prestamo p : prestamos) {

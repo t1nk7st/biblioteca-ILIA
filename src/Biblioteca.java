@@ -22,9 +22,9 @@ public class Biblioteca {
     }
 
     public Libro buscarPorTitulo(String titulo) {
-        for (Libro l : libros) {
-            if (l.getTitulo() == titulo) {
-                return l;
+        for (Libro libro : libros) {
+            if (libro.getTitulo() == titulo) {
+                return libro;
             }
         }
         return null;

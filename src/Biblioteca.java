@@ -134,7 +134,7 @@ public class Biblioteca {
         System.out.println("Devoluciones registradas: " + historico.size());
     }
 
-    private void imprimirLibro(Libro l) {
-        System.out.println(l.getTitulo() + " (" + l.getAutor() + ")");
+    private void imprimirLibro(Libro libro) {
+        System.out.println(libro.getTitulo() + " (" + libro.getAutor() + ")");
     }
 }

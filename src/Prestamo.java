@@ -22,7 +22,6 @@ public class Prestamo {
         return diaPrestamo;
     }
 
-    // calcula la multa
     public double calcularMulta(int hoy) {
         int diasTranscurridos = hoy - diaPrestamo;
         double multa = 0;

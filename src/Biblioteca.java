@@ -100,7 +100,7 @@ public class Biblioteca {
         System.out.println("--- Prestamos activos ---");
         double total = 0;
         for (Prestamo prestamo : prestamos) {
-            // calcular multa
+
             int diasTranscurridos = hoy - prestamo.getDiaPrestamo();
             double multa = 0;
             if (diasTranscurridos > 15) {

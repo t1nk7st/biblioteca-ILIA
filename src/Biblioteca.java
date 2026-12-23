@@ -54,7 +54,7 @@ public class Biblioteca {
     public double devolver(Libro l, int hoy) {
         Prestamo enc = null;
         for (Prestamo p : prestamos) {
-            if (p.getL() == l) {
+            if (p.getLibro() == l) {
                 enc = p;
             }
         }
@@ -110,7 +110,7 @@ public class Biblioteca {
                 }
             }
             total = total + m;
-            System.out.println(p.getL().getTitulo() + " | " + p.getS().getNombre() + " " + p.getS().getApellidos()
+            System.out.println(p.getLibro().getTitulo() + " | " + p.getS().getNombre() + " " + p.getS().getApellidos()
                     + " | " + x + " dias | multa: " + m);
         }
         System.out.println("Multas pendientes: " + total);

@@ -1,17 +1,17 @@
 public class Prestamo {
 
-    private Libro l;
+    private Libro libro;
     private Socio s;
     private int d;
 
-    public Prestamo(Libro l, Socio s, int d) {
-        this.l = l;
+    public Prestamo(Libro libro, Socio s, int d) {
+        this.libro = libro;
         this.s = s;
         this.d = d;
     }
 
-    public Libro getL() {
-        return l;
+    public Libro getLibro() {
+        return libro;
     }
 
     public Socio getS() {

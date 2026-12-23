@@ -64,18 +64,18 @@ public class Biblioteca {
         }
         // calcular multa
         int diasTranscurridos = hoy - prestamoEncontrado.getDiaPrestamo();
-        double m = 0;
+        double multa = 0;
         if (diasTranscurridos > 15) {
-            m = (diasTranscurridos - 15) * 0.25;
-            if (m > 5) {
-                m = 5;
+            multa = (diasTranscurridos - 15) * 0.25;
+            if (multa > 5) {
+                multa = 5;
             }
         }
         prestamos.remove(prestamoEncontrado);
         historico.add(prestamoEncontrado);
         libro.setPrestado(false);
-        System.out.println("Devolucion: " + libro.getTitulo() + " (" + diasTranscurridos + " dias) multa: " + m);
-        return m;
+        System.out.println("Devolucion: " + libro.getTitulo() + " (" + diasTranscurridos + " dias) multa: " + multa);
+        return multa;
     }
 
     public boolean esNovedad(Libro l) {

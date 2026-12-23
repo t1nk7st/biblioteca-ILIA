@@ -89,8 +89,8 @@ public class Biblioteca {
         System.out.println("==============================");
         int disponibles = 0;
         int prestados = 0;
-        for (Libro l : libros) {
-            if (l.isPrestado()) {
+        for (Libro libro : libros) {
+            if (libro.isPrestado()) {
                 prestados++;
             } else {
                 disponibles++;

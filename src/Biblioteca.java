@@ -115,9 +115,9 @@ public class Biblioteca {
         }
         System.out.println("Multas pendientes: " + total);
         System.out.println("--- Novedades disponibles ---");
-        for (Libro l : libros) {
-            if (esNovedad(l) && !l.isPrestado()) {
-                System.out.println(l.getTitulo() + " (" + l.getAutor() + ", " + l.getAnyo() + ")");
+        for (Libro libro : libros) {
+            if (esNovedad(libro) && !libro.isPrestado()) {
+                System.out.println(libro.getTitulo() + " (" + libro.getAutor() + ", " + libro.getAnyo() + ")");
             }
         }
         System.out.println("--- Socios ---");

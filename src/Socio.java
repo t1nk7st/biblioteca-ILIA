@@ -28,10 +28,6 @@ public class Socio {
         return dni;
     }
 
-    public String getEmail() {
-        return email;
-    }
-
     public int getEdad() {
         return edad;
     }

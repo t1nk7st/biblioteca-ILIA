@@ -53,9 +53,9 @@ public class Biblioteca {
 
     public double devolver(Libro libro, int hoy) {
         Prestamo prestamoEncontrado = null;
-        for (Prestamo p : prestamos) {
-            if (p.getLibro() == libro) {
-                prestamoEncontrado = p;
+        for (Prestamo prestamo : prestamos) {
+            if (prestamo.getLibro() == libro) {
+                prestamoEncontrado = prestamo;
             }
         }
         if (prestamoEncontrado == null) {

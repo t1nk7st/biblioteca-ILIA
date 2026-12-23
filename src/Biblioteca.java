@@ -13,8 +13,8 @@ public class Biblioteca {
         this.nombre = nombre;
     }
 
-    public void addLibro(Libro l) {
-        libros.add(l);
+    public void addLibro(Libro libro) {
+        libros.add(libro);
     }
 
     public void addSocio(Socio s) {

@@ -31,17 +31,17 @@ public class Biblioteca {
     }
 
     public boolean prestar(Libro libro, Socio socio, int dia) {
-        int cont = 0;
+        int numeroPrestamosActivos = 0;
         for (Prestamo p : prestamos) {
             if (p.getSocio().getDni().equals(socio.getDni())) {
-                cont++;
+                numeroPrestamosActivos++;
             }
         }
         if (libro.isPrestado() == true) {
             System.out.println("ERROR: " + libro.getTitulo() + " ya esta prestado");
             return false;
         }
-        if (!(cont < socio.calcularMaximoPrestamos())) {
+        if (!(numeroPrestamosActivos < socio.calcularMaximoPrestamos())) {
             System.out.println("ERROR: " + socio.getNombre() + " ha llegado al maximo de prestamos");
             return false;
         }

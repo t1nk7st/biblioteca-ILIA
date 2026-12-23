@@ -83,7 +83,6 @@ public class Biblioteca {
     }
 
     public void informe(int hoy) {
-        String textoAuxiliar = "";
         System.out.println("==============================");
         System.out.println("INFORME " + nombre + " - dia " + hoy);
         System.out.println("==============================");

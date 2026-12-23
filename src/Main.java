@@ -1,6 +1,6 @@
 public class Main {
 
-    public static void main(String[] args) {
+    public static void main(String[] argumentos) {
         Biblioteca b = new Biblioteca("Biblioteca Municipal de Xabia");
 
         Libro l1 = new Libro("El Quijote", "Miguel de Cervantes", "978-84-376-0494-7", 1605);

@@ -24,10 +24,10 @@ public class Prestamo {
 
     // calcula la multa
     public double calcularMulta(int hoy) {
-        int x = hoy - diaPrestamo;
+        int diasTranscurridos = hoy - diaPrestamo;
         double m = 0;
-        if (x > 15) {
-            m = (x - 15) * 0.25;
+        if (diasTranscurridos > 15) {
+            m = (diasTranscurridos - 15) * 0.25;
             if (m > 5) {
                 m = 5;
             }

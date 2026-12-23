@@ -51,15 +51,15 @@ public class Biblioteca {
         return true;
     }
 
-    public double devolver(Libro l, int hoy) {
+    public double devolver(Libro libro, int hoy) {
         Prestamo enc = null;
         for (Prestamo p : prestamos) {
-            if (p.getLibro() == l) {
+            if (p.getLibro() == libro) {
                 enc = p;
             }
         }
         if (enc == null) {
-            System.out.println("ERROR: " + l.getTitulo() + " no esta prestado");
+            System.out.println("ERROR: " + libro.getTitulo() + " no esta prestado");
             return 0;
         }
         // calcular multa
@@ -73,8 +73,8 @@ public class Biblioteca {
         }
         prestamos.remove(enc);
         historico.add(enc);
-        l.setPrestado(false);
-        System.out.println("Devolucion: " + l.getTitulo() + " (" + x + " dias) multa: " + m);
+        libro.setPrestado(false);
+        System.out.println("Devolucion: " + libro.getTitulo() + " (" + x + " dias) multa: " + m);
         return m;
     }
 

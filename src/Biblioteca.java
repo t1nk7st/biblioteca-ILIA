@@ -78,8 +78,8 @@ public class Biblioteca {
         return multa;
     }
 
-    public boolean esNovedad(Libro l) {
-        return l.getAnyo() >= 2025;
+    public boolean esNovedad(Libro libro) {
+        return libro.getAnyo() >= 2025;
     }
 
     public void informe(int hoy) {

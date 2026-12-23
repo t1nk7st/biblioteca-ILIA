@@ -18,15 +18,15 @@ public class Main {
 
         Socio sociaAna = new Socio("Ana", "Garcia Pons", "11111111A", "600111222", "ana@correo.es", 34);
         Socio socioLeo = new Socio("Leo", "Marti Ferrer", "22222222B", "600333444", "leo@correo.es", 11);
-        Socio s3 = new Socio("Nuria", "Bolufer Vives", "33333333C", "600555666", "nuria@correo.es", 52);
+        Socio sociaNuria = new Socio("Nuria", "Bolufer Vives", "33333333C", "600555666", "nuria@correo.es", 52);
         biblioteca.addSocio(sociaAna);
         biblioteca.addSocio(socioLeo);
-        biblioteca.addSocio(s3);
+        biblioteca.addSocio(sociaNuria);
 
         double total = 0;
         biblioteca.prestar(libroQuijote, sociaAna, 1);
         biblioteca.prestar(libroManolitoGafotas, socioLeo, 5);
-        biblioteca.prestar(libroQuijote, s3, 9);
+        biblioteca.prestar(libroQuijote, sociaNuria, 9);
         total = total + biblioteca.devolver(libroQuijote, 20);
         biblioteca.prestar(libroCodigoLimpio, sociaAna, 22);
         biblioteca.prestar(libroDragonDeXabia, socioLeo, 24);
@@ -38,7 +38,7 @@ public class Main {
         Libro buscado = biblioteca.buscarPorTitulo("La sombra del viento");
         if (buscado != null) {
             System.out.println("Encontrado: " + buscado.getTitulo() + " de " + buscado.getAutor());
-            biblioteca.prestar(buscado, s3, 42);
+            biblioteca.prestar(buscado, sociaNuria, 42);
         }
 
         biblioteca.informe(50);

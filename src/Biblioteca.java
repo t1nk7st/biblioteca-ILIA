@@ -101,17 +101,17 @@ public class Biblioteca {
         double total = 0;
         for (Prestamo prestamo : prestamos) {
             // calcular multa
-            int x = hoy - prestamo.getDiaPrestamo();
+            int diasTranscurridos = hoy - prestamo.getDiaPrestamo();
             double m = 0;
-            if (x > 15) {
-                m = (x - 15) * 0.25;
+            if (diasTranscurridos > 15) {
+                m = (diasTranscurridos - 15) * 0.25;
                 if (m > 5) {
                     m = 5;
                 }
             }
             total = total + m;
             System.out.println(prestamo.getLibro().getTitulo() + " | " + prestamo.getSocio().getNombre() + " " + prestamo.getSocio().getApellidos()
-                    + " | " + x + " dias | multa: " + m);
+                    + " | " + diasTranscurridos + " dias | multa: " + m);
         }
         System.out.println("Multas pendientes: " + total);
         System.out.println("--- Novedades disponibles ---");

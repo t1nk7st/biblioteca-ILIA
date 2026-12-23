@@ -16,19 +16,19 @@ public class Main {
         biblioteca.addLibro(libroCodigoLimpio);
         biblioteca.addLibro(libroMaresDeLaMarinaAlta);
 
-        Socio s1 = new Socio("Ana", "Garcia Pons", "11111111A", "600111222", "ana@correo.es", 34);
+        Socio sociaAna = new Socio("Ana", "Garcia Pons", "11111111A", "600111222", "ana@correo.es", 34);
         Socio s2 = new Socio("Leo", "Marti Ferrer", "22222222B", "600333444", "leo@correo.es", 11);
         Socio s3 = new Socio("Nuria", "Bolufer Vives", "33333333C", "600555666", "nuria@correo.es", 52);
-        biblioteca.addSocio(s1);
+        biblioteca.addSocio(sociaAna);
         biblioteca.addSocio(s2);
         biblioteca.addSocio(s3);
 
         double total = 0;
-        biblioteca.prestar(libroQuijote, s1, 1);
+        biblioteca.prestar(libroQuijote, sociaAna, 1);
         biblioteca.prestar(libroManolitoGafotas, s2, 5);
         biblioteca.prestar(libroQuijote, s3, 9);
         total = total + biblioteca.devolver(libroQuijote, 20);
-        biblioteca.prestar(libroCodigoLimpio, s1, 22);
+        biblioteca.prestar(libroCodigoLimpio, sociaAna, 22);
         biblioteca.prestar(libroDragonDeXabia, s2, 24);
         biblioteca.prestar(libroMaresDeLaMarinaAlta, s2, 25);
         total = total + biblioteca.devolver(libroManolitoGafotas, 40);

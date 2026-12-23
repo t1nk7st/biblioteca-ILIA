@@ -1,12 +1,12 @@
 public class Prestamo {
 
     private Libro libro;
-    private Socio s;
+    private Socio socio;
     private int d;
 
-    public Prestamo(Libro libro, Socio s, int d) {
+    public Prestamo(Libro libro, Socio socio, int d) {
         this.libro = libro;
-        this.s = s;
+        this.socio = socio;
         this.d = d;
     }
 
@@ -14,8 +14,8 @@ public class Prestamo {
         return libro;
     }
 
-    public Socio getS() {
-        return s;
+    public Socio getSocio() {
+        return socio;
     }
 
     public int getD() {

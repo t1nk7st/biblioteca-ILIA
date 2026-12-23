@@ -33,7 +33,7 @@ public class Biblioteca {
     public boolean prestar(Libro l, Socio s, int dia) {
         int cont = 0;
         for (Prestamo p : prestamos) {
-            if (p.getS().getDni().equals(s.getDni())) {
+            if (p.getSocio().getDni().equals(s.getDni())) {
                 cont++;
             }
         }
@@ -110,7 +110,7 @@ public class Biblioteca {
                 }
             }
             total = total + m;
-            System.out.println(p.getLibro().getTitulo() + " | " + p.getS().getNombre() + " " + p.getS().getApellidos()
+            System.out.println(p.getLibro().getTitulo() + " | " + p.getSocio().getNombre() + " " + p.getSocio().getApellidos()
                     + " | " + x + " dias | multa: " + m);
         }
         System.out.println("Multas pendientes: " + total);

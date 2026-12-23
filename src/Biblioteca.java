@@ -63,7 +63,7 @@ public class Biblioteca {
             return 0;
         }
         // calcular multa
-        int x = hoy - enc.getD();
+        int x = hoy - enc.getDiaPrestamo();
         double m = 0;
         if (x > 15) {
             m = (x - 15) * 0.25;
@@ -101,7 +101,7 @@ public class Biblioteca {
         double total = 0;
         for (Prestamo p : prestamos) {
             // calcular multa
-            int x = hoy - p.getD();
+            int x = hoy - p.getDiaPrestamo();
             double m = 0;
             if (x > 15) {
                 m = (x - 15) * 0.25;

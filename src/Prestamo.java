@@ -2,12 +2,12 @@ public class Prestamo {
 
     private Libro libro;
     private Socio socio;
-    private int d;
+    private int diaPrestamo;
 
-    public Prestamo(Libro libro, Socio socio, int d) {
+    public Prestamo(Libro libro, Socio socio, int diaPrestamo) {
         this.libro = libro;
         this.socio = socio;
-        this.d = d;
+        this.diaPrestamo = diaPrestamo;
     }
 
     public Libro getLibro() {
@@ -18,13 +18,13 @@ public class Prestamo {
         return socio;
     }
 
-    public int getD() {
-        return d;
+    public int getDiaPrestamo() {
+        return diaPrestamo;
     }
 
     // calcula la multa
     public double calc(int hoy) {
-        int x = hoy - d;
+        int x = hoy - diaPrestamo;
         double m = 0;
         if (x > 15) {
             m = (x - 15) * 0.25;

@@ -121,16 +121,16 @@ public class Biblioteca {
             }
         }
         System.out.println("--- Socios ---");
-        int inf = 0;
+        int infantiles = 0;
         int adu = 0;
         for (Socio s : socios) {
             if (s.getEdad() < 14) {
-                inf++;
+                infantiles++;
             } else {
                 adu++;
             }
         }
-        System.out.println("Infantiles: " + inf + " | Adultos: " + adu);
+        System.out.println("Infantiles: " + infantiles + " | Adultos: " + adu);
         System.out.println("Devoluciones registradas: " + historico.size());
     }
 

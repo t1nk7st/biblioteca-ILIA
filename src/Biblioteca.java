@@ -30,10 +30,10 @@ public class Biblioteca {
         return null;
     }
 
-    public boolean prestar(Libro libro, Socio s, int dia) {
+    public boolean prestar(Libro libro, Socio socio, int dia) {
         int cont = 0;
         for (Prestamo p : prestamos) {
-            if (p.getSocio().getDni().equals(s.getDni())) {
+            if (p.getSocio().getDni().equals(socio.getDni())) {
                 cont++;
             }
         }
@@ -41,13 +41,13 @@ public class Biblioteca {
             System.out.println("ERROR: " + libro.getTitulo() + " ya esta prestado");
             return false;
         }
-        if (!(cont < s.calcularMaximoPrestamos())) {
-            System.out.println("ERROR: " + s.getNombre() + " ha llegado al maximo de prestamos");
+        if (!(cont < socio.calcularMaximoPrestamos())) {
+            System.out.println("ERROR: " + socio.getNombre() + " ha llegado al maximo de prestamos");
             return false;
         }
         libro.setPrestado(true);
-        prestamos.add(new Prestamo(libro, s, dia));
-        System.out.println("Prestamo: " + libro.getTitulo() + " -> " + s.getNombre() + " " + s.getApellidos());
+        prestamos.add(new Prestamo(libro, socio, dia));
+        System.out.println("Prestamo: " + libro.getTitulo() + " -> " + socio.getNombre() + " " + socio.getApellidos());
         return true;
     }
 

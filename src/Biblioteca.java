@@ -123,8 +123,8 @@ public class Biblioteca {
         System.out.println("--- Socios ---");
         int infantiles = 0;
         int adultos = 0;
-        for (Socio s : socios) {
-            if (s.getEdad() < 14) {
+        for (Socio socio : socios) {
+            if (socio.getEdad() < 14) {
                 infantiles++;
             } else {
                 adultos++;

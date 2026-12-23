@@ -32,8 +32,8 @@ public class Biblioteca {
 
     public boolean prestar(Libro libro, Socio socio, int dia) {
         int numeroPrestamosActivos = 0;
-        for (Prestamo p : prestamos) {
-            if (p.getSocio().getDni().equals(socio.getDni())) {
+        for (Prestamo prestamo : prestamos) {
+            if (prestamo.getSocio().getDni().equals(socio.getDni())) {
                 numeroPrestamosActivos++;
             }
         }

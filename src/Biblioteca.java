@@ -17,8 +17,8 @@ public class Biblioteca {
         libros.add(libro);
     }
 
-    public void addSocio(Socio s) {
-        socios.add(s);
+    public void addSocio(Socio socio) {
+        socios.add(socio);
     }
 
     public Libro buscarPorTitulo(String titulo) {

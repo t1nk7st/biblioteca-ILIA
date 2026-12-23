@@ -3,13 +3,13 @@ public class Main {
     public static void main(String[] argumentos) {
         Biblioteca biblioteca = new Biblioteca("Biblioteca Municipal de Xabia");
 
-        Libro l1 = new Libro("El Quijote", "Miguel de Cervantes", "978-84-376-0494-7", 1605);
+        Libro libroQuijote = new Libro("El Quijote", "Miguel de Cervantes", "978-84-376-0494-7", 1605);
         Libro l2 = new Libro("La sombra del viento", "Carlos Ruiz Zafon", "978-84-08-04364-5", 2001);
         Libro l3 = new Libro("Manolito Gafotas", "Elvira Lindo", "978-84-204-4808-1", 1994);
         Libro l4 = new Libro("El dragon de Xabia", "Marta Sendra", "978-84-123-4567-0", 2025);
         Libro l5 = new Libro("Codigo limpio", "Robert C. Martin", "978-84-415-3210-6", 2012);
         Libro l6 = new Libro("Mares de la Marina Alta", "Pere Llorca", "978-84-999-0001-2", 2026);
-        biblioteca.addLibro(l1);
+        biblioteca.addLibro(libroQuijote);
         biblioteca.addLibro(l2);
         biblioteca.addLibro(l3);
         biblioteca.addLibro(l4);
@@ -24,10 +24,10 @@ public class Main {
         biblioteca.addSocio(s3);
 
         double total = 0;
-        biblioteca.prestar(l1, s1, 1);
+        biblioteca.prestar(libroQuijote, s1, 1);
         biblioteca.prestar(l3, s2, 5);
-        biblioteca.prestar(l1, s3, 9);
-        total = total + biblioteca.devolver(l1, 20);
+        biblioteca.prestar(libroQuijote, s3, 9);
+        total = total + biblioteca.devolver(libroQuijote, 20);
         biblioteca.prestar(l5, s1, 22);
         biblioteca.prestar(l4, s2, 24);
         biblioteca.prestar(l6, s2, 25);

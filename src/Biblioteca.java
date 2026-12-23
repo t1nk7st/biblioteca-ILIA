@@ -99,9 +99,9 @@ public class Biblioteca {
         System.out.println("Libros: " + libros.size() + " (disponibles: " + disponibles + ", prestados: " + prestados + ")");
         System.out.println("--- Prestamos activos ---");
         double total = 0;
-        for (Prestamo p : prestamos) {
+        for (Prestamo prestamo : prestamos) {
             // calcular multa
-            int x = hoy - p.getDiaPrestamo();
+            int x = hoy - prestamo.getDiaPrestamo();
             double m = 0;
             if (x > 15) {
                 m = (x - 15) * 0.25;
@@ -110,7 +110,7 @@ public class Biblioteca {
                 }
             }
             total = total + m;
-            System.out.println(p.getLibro().getTitulo() + " | " + p.getSocio().getNombre() + " " + p.getSocio().getApellidos()
+            System.out.println(prestamo.getLibro().getTitulo() + " | " + prestamo.getSocio().getNombre() + " " + prestamo.getSocio().getApellidos()
                     + " | " + x + " dias | multa: " + m);
         }
         System.out.println("Multas pendientes: " + total);

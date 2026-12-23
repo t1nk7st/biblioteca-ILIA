@@ -6,13 +6,13 @@ public class Main {
         Libro libroQuijote = new Libro("El Quijote", "Miguel de Cervantes", "978-84-376-0494-7", 1605);
         Libro libroSombraDelViento = new Libro("La sombra del viento", "Carlos Ruiz Zafon", "978-84-08-04364-5", 2001);
         Libro libroManolitoGafotas = new Libro("Manolito Gafotas", "Elvira Lindo", "978-84-204-4808-1", 1994);
-        Libro l4 = new Libro("El dragon de Xabia", "Marta Sendra", "978-84-123-4567-0", 2025);
+        Libro libroDragonDeXabia = new Libro("El dragon de Xabia", "Marta Sendra", "978-84-123-4567-0", 2025);
         Libro l5 = new Libro("Codigo limpio", "Robert C. Martin", "978-84-415-3210-6", 2012);
         Libro l6 = new Libro("Mares de la Marina Alta", "Pere Llorca", "978-84-999-0001-2", 2026);
         biblioteca.addLibro(libroQuijote);
         biblioteca.addLibro(libroSombraDelViento);
         biblioteca.addLibro(libroManolitoGafotas);
-        biblioteca.addLibro(l4);
+        biblioteca.addLibro(libroDragonDeXabia);
         biblioteca.addLibro(l5);
         biblioteca.addLibro(l6);
 
@@ -29,7 +29,7 @@ public class Main {
         biblioteca.prestar(libroQuijote, s3, 9);
         total = total + biblioteca.devolver(libroQuijote, 20);
         biblioteca.prestar(l5, s1, 22);
-        biblioteca.prestar(l4, s2, 24);
+        biblioteca.prestar(libroDragonDeXabia, s2, 24);
         biblioteca.prestar(l6, s2, 25);
         total = total + biblioteca.devolver(libroManolitoGafotas, 40);
         total = total + biblioteca.devolver(libroSombraDelViento, 41);
